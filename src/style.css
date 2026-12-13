@@ -113,7 +113,7 @@ main {
 
 #projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%),));
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px 20px;
 }
 
