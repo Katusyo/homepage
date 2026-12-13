@@ -149,7 +149,7 @@ main {
 
 .contact {
   display: grid;
-  grid-template-columns: minmax(0, 520px) minmax(220px, 380px);
+  grid-template-columns: minmax(0, 520px) minmax(120px, 250px);
   justify-content: center;
   gap: clamp(2px, 4vw, 48px);
   align-items: center;
@@ -175,9 +175,8 @@ main {
 }
 
 .contact-photo {
-  max-width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  width: 100%;
+  height: ato;
   border-radius: 8px;
 }
 
