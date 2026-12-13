@@ -7,211 +7,110 @@
         <title>Homepage</title>
     </head>
     <body>
-        <div class="container">
-            <header>
-
-                <div id="header-top">
-
-                    </div>
-
-                    <div id="user-top">
-                        <button class="notification-button">
-                            <img src="icons/bell-ring.svg"
-                        alt="notification icon" width="25" height="25">
-                        </button>
-
-                        <div class="photo">
-                            <img class="user-icon" src="icons/155949712.png"
-                            alt="User icon of Katusyo">
-                            <p class="user-name">Katusyo</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="header-bottom">
-                    <div id="user-info">
-                        <img class="user-icon" src="icons/155949712.png"
-                        alt="User icon of Katusyo">
-                        <div>
-                            <p>Hi there,</p>
-                            <p class="user-name">Katusyo (@Katsuyo)</p>
-                        </div>
-                    </div>
-                    
-                </div>
-            </header>
-                </div>
-        </div>
-
-        <aside class="top">
-            <div id="top-nav">
-                <div class="dash-logo">
-                    <img src="icons/ice-cream.svg"
-                    alt="Dashboard icon" width="30" height="30">
-                    <h5>Jason Ma</h5>
-                </div>
-            
-                <nav>
-                    <ul class="About">
-                        <h1>About Me</h1>
-                        <p class="about-text">Jason Ma -- Tokyo-based developer in training, building with JavaScript, HTML and CSS through The Odin Project and Harvard CS50. Former teacher, JLPT N2 candidate, code for Japan Member.</p>
-                    </ul>  
-
-                    <ul class="main">
-                        <h1>
-                            <img src="icons/8.png"
-                            alt="Project icon" width="30" height="30">
-                        </h1>
-                        <li>
-                            <img src="icons/tune-vertical.svg"
-                            alt="Settings icon" width="20" height="20">
-                            <a class="nav-link">Settings</a>
-                        </li>
-                        <li>
-                            <img src="icons/face-agent.svg"
-                            alt="Support icon" width="20" height="20">
-                            <a class="nav-link">Support</a>
-                        </li>
-                        <li>
-                            <img src="icons/shield-account.svg"
-                            alt="Privacy icon" width="20" height="20">
-                            <a class="nav-link">Privacy</a>
-                        </li>
-                    </ul>
-
-                    <ul class="Contact">
-                        <li>
-                           
-                            alt="Email icon" width="20" height="20">
-                            <a class="nav-link">Contact Me</a>
-                        </li>
-                    </ul>
-                </nav>
+        <header class="site-header">
+            <div class="logo">
+                <img src="icons/155949712.png" alt="Logo" width="30" height="30">
+                <span>Jason Ma</span>
             </div>
-        </aside>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
 
-    
-        <projects>
-            <div id="projects-sect">
-                <h2>Your Projects</h2>
+        <main>
+            <section id="about" class="about">
+                <img class="about-photo" src="icons/8.png" alt=""Photo of Jason Ma">
+                <div class="about-body">
+                    <h1>About Me</h1>
+                    <p class="about-text">Jason Ma -- Tokyo-based developer in training, building with JavaScript, HTML and CSS through The Odin Project and Harvard CS50. Former teacher, JLPT N2 candidate, code for Japan Member.</p>
+                    <div class="socials">
+                        <a href="https://github.com/Katusyo" aria-label="Github">
+                            <img src="icons/github-original.svg" alt="Github" width="28" height="28">
+                        </a>
+                        <a href="https://www.linkedin.com/in/jasongarma" aria-label="LinkedIn">
+                            <img src="icons/linkedin-plain.svg" alt="Linkedin" width="28" height="28">
+                        </a>
+                    </div>
+                </div>
+            </section>
 
+            <section id="projects" class="projects">
+                <h2>My Projects</h2>
                 <div id="projects-grid">
                     <div class="card">
                         <p class="title">Battleship</p>
-                        <p class="discription">Full game with drag-and-drop ship placement, a hunt-and-target computeropponent, and 2-player pass-and-play. 25 Jest tests.</p>
-
+                        <p class="description">Full game with drag-and-drop ship placement, a hunt-and-target computeropponent, and 2-player pass-and-play. 25 Jest tests.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
+                            <a href="https://katusyo.github.io/battleship/" aria-label="Battleship live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/battleship" aria-label="Battleship code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
                         </div>
                     </div>
+
                     <div class="card">
                         <p class="title">Knights Travails</p>
-                        <p class="discription">Breadth-first search finds a knight's shortest path on a clickable, animates board. 6-test Jest suite.</p>
-
+                        <p class="description">Breadth-first search finds a knight's shortest path on a clickable, animates board. 6-test Jest suite.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
+                            <a href="https://katusyo.github.io/knight/" aria-label="Knights Travails live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/knight" aria-label="Knights Travails code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
                         </div>
                     </div>
+
                     <div class="card">
                         <p class="title">Gundam Card Game Tracker</p>
-                        <p class="discription">Search 2,300+ cards and track a 50-card deck; live API via a Cloudflare Worker proxy.</p>
-
+                        <p class="description">Search 2,300+ cards and track a 50-card deck; live API via a Cloudflare Worker proxy.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
-                        </div>                    
+                            <a href="https://katusyo.github.io/gcg-tracker/" aria-label="GCG Tracker live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/gcg-tracker" aria-label="GCG Tracker code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
+                        </div>
                     </div>
+
                     <div class="card">
-                        <p class="title">Weather App</p>
-                        <p class="discription">Live weather from a REST API, with search and unit handling.</p>
-
+                        <p class="title">Weather</p>
+                        <p class="description">Live weather from a REST API, with search and unit handling.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
-                        </div>                    
+                            <a href="https://katusyo.github.io/weather/" aria-label="Weather live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/weather" aria-label="Weather code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
+                        </div>
                     </div>
+
                     <div class="card">
                         <p class="title">Todo List</p>
-                        <p class="discription">Projects and tasks persisted in localStorage./p>
-
+                        <p class="description">Projects and tasks persisted in localStorage.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
-                        </div>                    
+                            <a href="https://katusyo.github.io/todo-list/" aria-label="Todo List live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/todo-list" aria-label="Todo List code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
+                        </div>
                     </div>
+
                     <div class="card">
                         <p class="title">Restaurant Page</p>
-                        <p class="discription">Tabbed single-page site built with webpack modules.</p>
-
+                        <p class="description">Tabbed single-page site built with webpack modules.</p>
                         <div class="project-icons">
-                            <button type="submit" class="favorite-button">
-                            <img src="icons/star-shooting.svg"
-                            alt="Favorite icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="watch-button">
-                            <img src="icons/eye-plus-outline.svg"
-                            alt="Watch icon" width="20" height="20">
-                            </button>
-                            <button type="submit" class="share-button">
-                            <img src="icons/export-variant.svg"
-                            alt="Share icon" width="20" height="20">
-                            </button>
-                        </div>                    
+                            <a href="https://katusyo.github.io/restaurant/" aria-label="Restaurant Page live demo"><img src="icons/eye-plus-outline.svg" alt="Live demo" width="20" height="20"></a>
+                            <a href="https://github.com/Katusyo/restaurant" aria-label="Restaurant Page code on Github"><img src="icons/github-original.svg" alt="Github" width="20" height="20"></a>
+                        </div>
                     </div>
                 </div>
+            </section>
+        </main>
+
+        <footer id="contact" class="contact">
+            <div class="contact-body">
+                <h2>Contact Me</h2>
+                <p>Please get in touch if you think our work could be mutually beneficial.</p>
+                <p><a href="mailto:jasongarma@gmail.com">jasongarma@gmail.com</a></p>
+                <div class="socials">
+                    <a href="https://github.com/Katusyo" aria-label="Github">
+                        <img src="icons/github-original.svg" alt="Github" width="28" height="28">
+                    </a>
+                    <a href="https://www.linkedin.com/in/jasongarma" aria-label="LinkedIn">
+                        <img src="icons/linkedin-plain.svg" alt="Linkedin" width="28" height="28">
+                        </a>
                 </div>
-        </projects>
+            </div>
+            <img class="contact-photo" src="icons/281.jpg" alt="Photo of Jason Ma">
+        </footer>
     </body>
 </html>
